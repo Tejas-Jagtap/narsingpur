@@ -23,7 +23,7 @@ export default function AdministrationPage() {
       MarathiName: "शोभा सुभाष जगताप",
       EnglishName: "Shobha Subhash Jagtap",
       positionKey: "सरपंच / Sarpanch",
-      image: "/images/Seal_of_Maharashtra.svg.png",
+      image: "/images/Profile_Picture/grampanchayat_narsingpur/सरपंच.jpeg",
       phone: "+91-8975005619",
       phoneDevnagari: "+९१-८९७५००५६१९",
       email: "shobha3004@gmail.com",
@@ -43,7 +43,7 @@ export default function AdministrationPage() {
       MarathiName: "पुजा सुनेंद्र जाधव",
       EnglishName: "Pooja Sunendra Jadhav",
       positionKey: "ग्रामसेवक / Gramsevak",
-      image: "/images/Seal_of_Maharashtra.svg.png",
+      image: "/images/Profile_Picture/grampanchayat_narsingpur/ग्रामपंचायत अधिकारी.jpeg",
       phone: "+91-7758804877",
       phoneDevnagari: "+९१-७७५८८०४८७७",
       email: "poojadhav1127@gmail.com",
@@ -65,7 +65,7 @@ export default function AdministrationPage() {
       MarathiName: "दिपाली दिलीप धुमाळ",
       EnglishName: "Dipali Dilip Dhumal",
       positionKey: "सदस्य / Member",
-      image: "/images/Seal_of_Maharashtra.svg.png",
+      image: "/images/Profile_Picture/grampanchayat_narsingpur/दिपाली दिलीप धुमाळ (सदस्य).jpeg",
       phone: "+91-9850996791",
       phoneDevnagari: "+९१-९८५०९९६७९१",
       email: "",
@@ -75,7 +75,7 @@ export default function AdministrationPage() {
       MarathiName: "दयानंद भिमराव सुर्वे",
       EnglishName: "Dayanand Bhimrao Surve",
       positionKey: "सदस्य / Member",
-      image: "/images/Seal_of_Maharashtra.svg.png",
+      image: "/images/Profile_Picture/grampanchayat_narsingpur/दयानंद भिमराव सुर्वे (सदस्य).jpeg",
       phone: "+91-9657469965",
       phoneDevnagari: "+९१-९६५७४६९९६५",
       email: "",
@@ -85,7 +85,7 @@ export default function AdministrationPage() {
       MarathiName: "वंदना अनंत बारटक्के",
       EnglishName: "Vandana Anant Bartakke",
       positionKey: "सदस्य / Member",
-      image: "/images/Seal_of_Maharashtra.svg.png",
+      image: "/images/Profile_Picture/grampanchayat_narsingpur/वंदना अनंत बारटक्के (सदस्य).jpeg",
       phone: "+91-9588667729",
       phoneDevnagari: "+९१-९५८८६६७७२९",
       email: "",
@@ -95,7 +95,7 @@ export default function AdministrationPage() {
       MarathiName: "सागर नागेश कुंभार",
       EnglishName: "Sagar Nagesh Kumbhar",
       positionKey: "सदस्य / Member",
-      image: "/images/Seal_of_Maharashtra.svg.png",
+      image: "/images/Profile_Picture/grampanchayat_narsingpur/सागर नागेश कुंभार (सदस्य).jpeg",
       phone: "+91-9881979213",
       phoneDevnagari: "+९१-९८८१९७९२१३",
       email: "",
@@ -105,7 +105,7 @@ export default function AdministrationPage() {
       MarathiName: "वर्षा जयकर कदम",
       EnglishName: "Varsha Jaykar Kadam",
       positionKey: "सदस्य / Member",
-      image: "/images/Seal_of_Maharashtra.svg.png",
+      image: "/images/Profile_Picture/grampanchayat_narsingpur/वर्षा जयकर कदम (सदस्य).jpeg",
       phone: "+91-7038072937",
       phoneDevnagari: "+९१-७०३८०७२९३७",
       email: "",
@@ -115,7 +115,7 @@ export default function AdministrationPage() {
       MarathiName: "दिपाली संतोष कांबळे",
       EnglishName: "Dipali Santosh Kamble",
       positionKey: "सदस्य / Member",
-      image: "/images/Seal_of_Maharashtra.svg.png",
+      image: "/images/Profile_Picture/grampanchayat_narsingpur/दिपाली संतोष कांबळे (सदस्य).jpeg",
       phone: "+91-9561467005",
       phoneDevnagari: "+९१-९५६१४६७००५",
       email: "",
@@ -125,7 +125,7 @@ export default function AdministrationPage() {
       MarathiName: "विद्याराणी नितीन पाटील",
       EnglishName: "Vidyarani Nitin Patil",
       positionKey: "सदस्य / Member",
-      image: "/images/Seal_of_Maharashtra.svg.png",
+      image: "/images/Profile_Picture/grampanchayat_narsingpur/विद्यारानी नितीन पाटील (सदस्य).jpeg",
       phone: "+91-8956006469",
       phoneDevnagari: "+९१-८९५६००६४६९",
       email: "",
@@ -135,7 +135,7 @@ export default function AdministrationPage() {
       MarathiName: "शोभाताई प्रल्हाद लाड",
       EnglishName: "Shobhatabai Pralhad Lad",
       positionKey: "सदस्य / Member",
-      image: "/images/Seal_of_Maharashtra.svg.png",
+      image: "/images/Profile_Picture/grampanchayat_narsingpur/शोभाताई प्रल्हाद लाड (सदस्य).jpeg",
       phone: "+91-9156863905",
       phoneDevnagari: "+९१-९१५६८६३९०५",
       email: "",
@@ -145,7 +145,7 @@ export default function AdministrationPage() {
       MarathiName: "भीमराव राजाराम साळुंखे",
       EnglishName: "Bhimrao Rajaram Salunkhe",
       positionKey: "सदस्य / Member",
-      image: "/images/Seal_of_Maharashtra.svg.png",
+      image: "/images/Profile_Picture/grampanchayat_narsingpur/भिमराव राजाराम साळुंखे (सदस्य).jpeg",
       phone: "+91-8600155695",
       phoneDevnagari: "+९१-८६००१५५६९५",
       email: "",
@@ -233,15 +233,16 @@ export default function AdministrationPage() {
                 className="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300"
               >
                 <div className="bg-gradient-to-r from-government-blue to-government-green p-4 text-white text-center">
-                  <div className="w-24 h-24 mx-auto mb-3 rounded-full overflow-hidden border-4 border-white">
-                    <Image
-                      src={"/images/Seal_of_Maharashtra.svg.png"}
+                  <div className="w-24 h-32 mx-auto mb-3 rounded-full overflow-hidden border-4 border-white">
+                    { <Image
+                      src={member.image}
                       alt={"member.name"}
                       width={500}
                       height={500}
                       className="w-full h-full object-cover"
-                    />
-                    <FaUserCircle />
+                    /> }
+                   
+
                   </div>
                   <h3 className="text-lg sm:text-xl font-bold">
                     {member.positionKey}
